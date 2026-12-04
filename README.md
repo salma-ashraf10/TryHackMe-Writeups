@@ -1,5 +1,9 @@
 # TryHackMe Writeups
 
+بِسْمِ اللَّـهِ الرَّحْمَـٰنِ الرَّحِيمِ
+
+اللهم علّمنا ما ينفعنا، وانفعنا بما علّمتنا، وزدنا علمًا.
+
 Documenting my TryHackMe journey through detailed writeups, and practical walkthroughs. Covering Linux, Windows, networking, web application security, privilege escalation, enumeration, and penetration testing techniques.
 
 ## Challenges
