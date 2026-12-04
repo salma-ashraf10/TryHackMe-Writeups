@@ -1,4 +1,4 @@
-# Wonderland Challenge
+# Wonderland Room
 **Platform:** TryHackMe  
 **Machine:** Wonderland  
 **Difficulty:** Medium
